@@ -3,19 +3,13 @@ About geographiclib-feedstock
 
 Feedstock license: [BSD-3-Clause](https://github.com/conda-forge/geographiclib-feedstock/blob/main/LICENSE.txt)
 
-Home: https://github.com/geographiclib/geographiclib-python
+Home: https://geographiclib.sourceforge.io/Python/
 
 Package license: MIT
 
 Summary: The geodesic routines from GeographicLib
 
-Development: https://github.com/geographiclib/geographiclib-python
-
 Documentation: https://geographiclib.sourceforge.io/Python/doc/
-
-This implements algorithms for geodesics (Karney, 2013) for solving
-the direct and inverse problems for an ellipsoid of revolution.
-
 
 Current build status
 ====================
