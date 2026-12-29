@@ -1,14 +1,14 @@
 {% set name = "geographiclib" %}
-{% set version = "2.1" %}
+{% set version = "2.2" %}
 
 
 package:
   name: {{ name|lower }}
-  version: {{ version }}
+  version: "{{ version }}"
 
 source:
   url: https://pypi.org/packages/source/{{ name[0] }}/{{ name }}/geographiclib-{{ version }}.tar.gz
-  sha256: 6a6545e6262d0ed3522e13c515713718797e37ed8c672c31ad7b249f372ef108
+  sha256: a9bc607a19088210cd331ef72336c091252f9b4425c669ac73af75c26e39e726
 
 build:
   number: 0
