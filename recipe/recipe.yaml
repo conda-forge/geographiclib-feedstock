@@ -1,7 +1,7 @@
 schema_version: 1
 
 context:
-  version: "2.2"
+  version: "2.2.1"
 
 package:
   name: geographiclib
@@ -9,7 +9,7 @@ package:
 
 source:
   url: https://files.pythonhosted.org/packages/source/g/geographiclib/geographiclib-${{ version }}.tar.gz
-  sha256: a9bc607a19088210cd331ef72336c091252f9b4425c669ac73af75c26e39e726
+  sha256: fcd3daf137cc014344aa435aedb677eac59b1ac8d509e26244d44c199a9a1b5a
 
 build:
   number: 0
